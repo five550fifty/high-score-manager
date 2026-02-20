@@ -1,0 +1,7 @@
+Alice,6
+Artem,5
+Anwar,10
+Esil,10
+Daniel,4
+a,3
+10,10
